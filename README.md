@@ -15,9 +15,9 @@ Información actualizada a noviembre de 2026. Consulta siempre las fuentes ofici
 | | ~~23H2~~ | ~~Home / Pro~~ | ~~🗓️ 11 de noviembre de 2025~~ *(finalizado)* |
 | | | ~~Enterprise / Education~~ | ~~🗓️ 10 de noviembre de 2026~~ *(finalizado)* |
 | | ~~24H2~~ | ~~Home / Pro~~ | ~~🗓️ 13 de octubre de 2026~~ *(finalizado)* |
-| | 24H2 | Enterprise / Education | 🗓️ 12 de octubre de 2027 |
-| | 25H2 | Home / Pro | 🗓️ 12 de octubre de 2027 |
-| | 25H2 | Enterprise / Education | 🗓️ 10 de octubre de 2028 |
+|  **Windows 11** | 24H2 | Enterprise / Education | 🗓️ 12 de octubre de 2027 |
+|  **Windows 11**  | 25H2 | Home / Pro | 🗓️ 12 de octubre de 2027 |
+|  **Windows 11**  | 25H2 | Enterprise / Education | 🗓️ 10 de octubre de 2028 |
 
 ---
 
