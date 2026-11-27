@@ -6,18 +6,18 @@ Información actualizada a noviembre de 2026. Consulta siempre las fuentes ofici
 
 | Sistema Operativo | Versión | Edición | Fin de Soporte |
 |------------------|----------|----------|----------------|
-| **Windows 10** | 22H2 | Home / Pro | 🗓️ 14 de octubre de 2025 *(finalizado)* |
-| | 22H2 | Enterprise / Education | 🗓️ 14 de octubre de 2025 *(finalizado)* |
-| **Windows 11** | 21H2 | Home / Pro | 🗓️ 10 de octubre de 2023 *(finalizado)* |
-| | | Enterprise / Education | 🗓️ 8 de octubre de 2024 *(finalizado)* |
-| | 22H2 | Home / Pro | 🗓️ 8 de octubre de 2024 *(finalizado)* |
-| | | Enterprise / Education | 🗓️ 14 de octubre de 2025 *(finalizado)* |
-| | 23H2 | Home / Pro | 🗓️ 11 de noviembre de 2025 *(finalizado)* |
-| | | Enterprise / Education | 🗓️ 10 de noviembre de 2026 *(finalizado)* |
-| | 24H2 | Home / Pro | 🗓️ 13 de octubre de 2026 *(finalizado)* |
-| | | Enterprise / Education | 🗓️ 12 de octubre de 2027 |
+| ~~**Windows 10**~~ | ~~22H2~~ | ~~Home / Pro~~ | ~~🗓️ 14 de octubre de 2025~~ *(finalizado)* |
+| | ~~22H2~~ | ~~Enterprise / Education~~ | ~~🗓️ 14 de octubre de 2025~~ *(finalizado)* |
+| ~~**Windows 11**~~ | ~~21H2~~ | ~~Home / Pro~~ | ~~🗓️ 10 de octubre de 2023~~ *(finalizado)* |
+| | | ~~Enterprise / Education~~ | ~~🗓️ 8 de octubre de 2024~~ *(finalizado)* |
+| | ~~22H2~~ | ~~Home / Pro~~ | ~~🗓️ 8 de octubre de 2024~~ *(finalizado)* |
+| | | ~~Enterprise / Education~~ | ~~🗓️ 14 de octubre de 2025~~ *(finalizado)* |
+| | ~~23H2~~ | ~~Home / Pro~~ | ~~🗓️ 11 de noviembre de 2025~~ *(finalizado)* |
+| | | ~~Enterprise / Education~~ | ~~🗓️ 10 de noviembre de 2026~~ *(finalizado)* |
+| | ~~24H2~~ | ~~Home / Pro~~ | ~~🗓️ 13 de octubre de 2026~~ *(finalizado)* |
+| | 24H2 | Enterprise / Education | 🗓️ 12 de octubre de 2027 |
 | | 25H2 | Home / Pro | 🗓️ 12 de octubre de 2027 |
-| | | Enterprise / Education | 🗓️ 10 de octubre de 2028 |
+| | 25H2 | Enterprise / Education | 🗓️ 10 de octubre de 2028 |
 
 ---
 
@@ -36,8 +36,8 @@ Información actualizada a noviembre de 2026. Consulta siempre las fuentes ofici
 
 | Sistema Operativo | Versión | Fin de Soporte Principal | Fin de Soporte Extendido |
 |------------------|----------|--------------------------|--------------------------|
-| **Windows Server 2012** | 2012 | Finalizado | 🗓️ 10 de octubre de 2023 |
-| **Windows Server 2012 R2** | 2012 R2 | Finalizado | 🗓️ 10 de octubre de 2023 |
+| ~~**Windows Server 2012**~~ | ~~2012~~ | ~~Finalizado~~ | ~~🗓️ 10 de octubre de 2023~~ |
+| ~~**Windows Server 2012 R2**~~ | ~~2012 R2~~ | ~~Finalizado~~ | ~~🗓️ 10 de octubre de 2023~~ |
 | **Windows Server 2016** | 1607 | Finalizado | 🗓️ 12 de enero de 2027 |
 | **Windows Server 2019** | 1809 | 🗓️ 9 de enero de 2024 | 🗓️ 9 de enero de 2029 |
 | **Windows Server 2022** | 21H2 | 🗓️ 13 de octubre de 2026 | 🗓️ 14 de octubre de 2031 |
@@ -49,9 +49,9 @@ Información actualizada a noviembre de 2026. Consulta siempre las fuentes ofici
 
 | Producto | Fin de Soporte |
 |-----------|----------------|
-| **Office 2016** | 🗓️ 14 de octubre de 2025 *(finalizado)* |
-| **Office 2019** | 🗓️ 14 de octubre de 2025 *(finalizado)* |
-| **Office LTSC 2021** | 🗓️ 13 de octubre de 2026 *(finalizado)* |
+| ~~**Office 2016**~~ | ~~🗓️ 14 de octubre de 2025~~ *(finalizado)* |
+| ~~**Office 2019**~~ | ~~🗓️ 14 de octubre de 2025~~ *(finalizado)* |
+| ~~**Office LTSC 2021**~~ | ~~🗓️ 13 de octubre de 2026~~ *(finalizado)* |
 | **Office LTSC 2024** | 🗓️ 9 de octubre de 2029 |
 | **Microsoft 365 Apps** | ✅ Mientras la suscripción permanezca activa |
 
